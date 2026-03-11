@@ -1,0 +1,27 @@
+.Polaris-IndexTable__Table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.Polaris-IndexTable__Table th:nth-child(2),
+.Polaris-IndexTable__Table td:nth-child(2) {
+  width: 35%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.Polaris-IndexTable__Table th:nth-child(3),
+.Polaris-IndexTable__Table td:nth-child(3) {
+  width: 12%;
+}
+
+.Polaris-IndexTable__Table th:nth-child(4),
+.Polaris-IndexTable__Table td:nth-child(4) {
+  width: 20%;
+}
+
+.Polaris-IndexTable__Table th:nth-child(5),
+.Polaris-IndexTable__Table td:nth-child(5) {
+  width: 25%;
+}

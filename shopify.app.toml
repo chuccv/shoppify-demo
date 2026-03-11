@@ -1,0 +1,19 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "7a590b5769a87d1da81d7e73c36b776f"
+name = "todo-app-ex"
+application_url = "https://api-2pcmxjzfea-uc.a.run.app"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-04"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products"
+
+[auth]
+redirect_urls = [ "https://api-2pcmxjzfea-uc.a.run.app/api/auth/callback" ]

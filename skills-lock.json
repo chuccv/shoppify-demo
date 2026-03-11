@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "app-shopify-polaris-web-components": {
+      "source": "niccos-shopify-workspace/shopify-cursor-skills",
+      "sourceType": "github",
+      "computedHash": "43797141b12449b81b64fd96bf50c9e212a9f40aff32672f45666306d244bcbe"
+    }
+  }
+}
